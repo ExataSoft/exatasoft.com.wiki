@@ -26,9 +26,9 @@ A opção /E serve para copiar todas as subpastas da pasta de origem.
 
 ———————————————————————
 
-### Exemplos de como usar os comandos acima:
+## Exemplos de como usar os comandos acima:
 
-Exemplo1: (ignorando apenas uma extensão)
+### Exemplo1: (ignorando apenas uma extensão)
 
 No windows(7/8.x/10),
 
@@ -54,7 +54,7 @@ Neste caso: temos .jpg como a extensão a ser ignorada,
             e a de destino sendo a PastaB 
 Ignorando mais de uma extensão:
 
-Exemplo2: (ignorando duas extensões)
+### Exemplo2: (ignorando duas extensões)
 
 (echo .txt & echo .jpg) > arq.txt & xcopy /E/C/Q/Y/I /EXCLUDE:arq.txt  "%USERPROFILE%\Downloads"  "%USERPROFILE%\Documentos" 
 Exemplo3: (ignorando três extensões)
@@ -69,13 +69,14 @@ Para um uso constante crie um arquivo de lote (.bat), copie e cole o comando nel
 Espero ter ajudado!
 
 Prof. Marcelo Brito.
-Meu Website:
-[Exatas & Software](https://exatasoft.com)
-Quora:
+### Meu Website:
+[Exatas & Software](https://exatasoft.com) 
+
+### Quora:
 [Marcelo Brito - Quora em Inglês](https://www.quora.com/profile/Marcelo-Brito-47)
 [Marcelo Brito - Quora em Português](https://pt.quora.com/profile/Marcelo-Brito-31)
 
-Resolvi criar este escript, roda no cmd (prompt do windows):
+### Resolvi criar este escript, roda no cmd (prompt do windows):
 
 Baixe aqui: [Copiar.bat](https://exatasoft.com/files/copiar.bat)
 
