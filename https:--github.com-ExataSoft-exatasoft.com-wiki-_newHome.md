@@ -84,24 +84,16 @@ Baixe aqui: [Copiar.bat](https://exatasoft.com/files/copiar.bat)
 Ou, se preferir, copie e cole no "bloco de notas" o script baixo
 
 e salve com nome de copiar.bat (extensão .bat e não .txt)
-`@echo off 
 
+@echo off 
 REM  *************************************** 
-
 REM  * Script - copiar.bat                 * 
-
 REM  * Autor: Prof. Marcelo Brito.         * 
-
 REM  * Data : 13/04/2023                   * 
-
 REM  * Sobre: script para copiar uma pasta * 
-
 REM  *        e suas subpastas, ignorando  * 
-
 REM  *        arquivos de uma determinada  * 
-
 REM  *        extensao.                    * 
-
 REM  *************************************** 
 echo  _________________________________ 
 echo [  ___  __  ____  __   __   ____  ] 
