@@ -1,15 +1,14 @@
 Seja Bem-Vindo ao exatasoft.com Wiki!
-
-Como copiar pastas e arquivos ignorando todos os arquivos de uma determinada extensão no Windows 10?
+# Como copiar pastas e arquivos ignorando todos os arquivos de uma determinada extensão no Windows 10?
 
 Você pode usar os seguintes comandos no prompt do windows:
 Tem um script pronto para baixar, no final desta "resposta" …
 
-(i) Ignorando apenas uma extensão:
+## (i) Ignorando apenas uma extensão:
 
 echo .ext1 > arq.txt & xcopy /E/C/Q/Y/I /EXCLUDE:arq.txt "origem" "destino"
 
-(ii) Ignorando mais de uma extensão:
+## (ii) Ignorando mais de uma extensão:
 
 (echo .ext1 & echo .ext2 ) > arq.txt & xcopy /E/C/Q/Y/I /EXCLUDE:arq.txt "origem" "destino"
 
@@ -27,7 +26,7 @@ A opção /E serve para copiar todas as subpastas da pasta de origem.
 
 ———————————————————————
 
-Exemplos de como usar os comandos acima:
+### Exemplos de como usar os comandos acima:
 
 Exemplo1: (ignorando apenas uma extensão)
 
