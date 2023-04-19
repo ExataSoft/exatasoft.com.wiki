@@ -74,6 +74,7 @@ Prof. Marcelo Brito.
 
 ### Quora:
 [Marcelo Brito - Quora em Inglês](https://www.quora.com/profile/Marcelo-Brito-47)
+
 [Marcelo Brito - Quora em Português](https://pt.quora.com/profile/Marcelo-Brito-31)
 
 ### Resolvi criar este escript, roda no cmd (prompt do windows):
