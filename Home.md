@@ -70,16 +70,15 @@ Para um uso constante crie um arquivo de lote (.bat), copie e cole o comando nel
 Espero ter ajudado!
 
 Prof. Marcelo Brito.
-
-Exatas & Softwares
-Website: https://exatasoft.com
+Meu Website:
+[Exatas & Software](https://exatasoft.com)
 Quora:
 [Marcelo Brito - Quora em Inglês](https://www.quora.com/profile/Marcelo-Brito-47)
 [Marcelo Brito - Quora em Português](https://pt.quora.com/profile/Marcelo-Brito-31)
 
 Resolvi criar este escript, roda no cmd (prompt do windows):
 
-Baixe aqui: https://exatasoft.com/files/copiar.bat
+Baixe aqui: [Copiar.bat](https://exatasoft.com/files/copiar.bat)
 
 Ou, se preferir, copie e cole no "bloco de notas" o script baixo
 
