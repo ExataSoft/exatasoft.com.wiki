@@ -1,4 +1,4 @@
-Seja Bem-Vindo ao exatasoft.com Wiki!
+Seja Bem-Vindo ao ExataSoft.com Wiki!
 # Como copiar pastas e arquivos ignorando todos os arquivos de uma determinada extensão no Windows 10?
 
 Você pode usar os seguintes comandos no prompt do windows:
