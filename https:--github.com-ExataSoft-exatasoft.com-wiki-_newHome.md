@@ -84,8 +84,7 @@ Baixe aqui: [Copiar.bat](https://exatasoft.com/files/copiar.bat)
 Ou, se preferir, copie e cole no "bloco de notas" o script baixo
 
 e salve com nome de copiar.bat (extensão .bat e não .txt)
-
-@echo off 
+`@echo off 
 
 REM  *************************************** 
 
@@ -143,3 +142,4 @@ echo.
 pause 
 cls 
 REM ******************* Fim Script **********************
+`
